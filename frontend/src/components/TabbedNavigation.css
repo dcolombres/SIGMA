@@ -1,0 +1,29 @@
+/* src/components/TabbedNavigation.css */
+
+.tab-navigation {
+    display: flex;
+    justify-content: center;
+    background-color: #f0f0f0;
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.tab-item {
+    padding: 8px 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    border-radius: 0px;
+    transition: background-color 0.3s ease;
+    margin: 0 3px;
+    font-size: 0.9rem;
+}
+
+.tab-item:hover {
+    background-color: #e0e0e0;
+}
+
+.tab-item.active {
+    background-color: #007bff;
+    color: white;
+}

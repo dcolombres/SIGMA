@@ -1,0 +1,276 @@
+[2025-08-22T19:37:36.401Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T19:37:36.411Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T19:37:36.431Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T19:37:36.433Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T19:46:09.717Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:45:55.054Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:45:55.086Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T20:45:55.155Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:45:55.159Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T20:48:48.923Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:51:37.731Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:51:37.733Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T20:51:37.757Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T20:51:37.768Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:52:58.063Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:52:58.126Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T20:52:58.133Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T20:52:58.157Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T20:59:22.448Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:01:41.798Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:01:57.375Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:02:26.080Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:09:33.700Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:09:37.890Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:09:37.893Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:09:37.915Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:09:37.917Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:09:48.731Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:09:48.735Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:09:48.745Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:09:48.770Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:10:04.936Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:10:32.885Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:11:00.197Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:11:48.415Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:11:48.424Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:11:48.468Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:11:48.474Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:15:45.997Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:15:46.000Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:15:46.017Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:15:46.019Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:17:57.282Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:17:57.294Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+
+[2025-08-22T21:17:57.308Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:49:18
+
+[2025-08-22T21:17:57.314Z]
+error: database "dcolom" does not exist
+    at /Users/dcolom/DDSinventario/backend/node_modules/pg-pool/index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /Users/dcolom/DDSinventario/backend/index.js:159:18
+

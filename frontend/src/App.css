@@ -1,0 +1,80 @@
+/* src/App.css */
+
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1 {
+    font-size: 1.4rem; /* Smaller h1 */
+    color: cadetblue;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 1.3rem; /* Smaller h2 */
+    font-weight: 600;
+}
+
+h3{
+    font-size: 1.2rem; /* Smaller h2 */
+    font-weight: 200;
+}
+
+.App {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.App-header {
+    background-color: #282c34;
+    padding: 15px;
+    color: white;
+    margin-bottom: 0; /* Remove margin-bottom from header */
+    display: flex; /* Use flexbox for alignment */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+}
+
+.App-logo {
+    height: 60px; /* Adjust height as needed */
+    pointer-events: none;
+}
+
+main {
+    flex-grow: 1; /* Allow main content to grow and push footer down */
+    padding: 1rem; /* Adjust padding */
+    max-width: 100%; /* Remove max-width */
+    margin: 0; /* Remove margin */
+}
+
+
+
+
+.error {
+    color: #d32f2f;
+    background-color: #ffcdd2;
+    border: 1px solid #d32f2f;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 0.75rem 0;
+}
+
+.App-footer {
+    background-color: #282c34;
+    color: white;
+    padding: 8px;
+    margin-top: auto; /* Push footer to the bottom */
+    font-size: 0.7rem;
+    text-align: center;
+}
